@@ -1,0 +1,18 @@
+{
+  "input_size": 64,
+  "epochs_trained": 18,
+  "images": {
+    "train": 12062,
+    "val": 1505,
+    "test": 1513
+  },
+  "test_accuracy": 0.9874,
+  "per_class_f1": {
+    "Arborio": 0.985,
+    "Basmati": 0.9852,
+    "Ispala": 0.9983,
+    "Jasmine": 0.9839,
+    "Karacadag": 0.9849
+  },
+  "parameters": 415525
+}
